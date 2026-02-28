@@ -1,0 +1,21 @@
+{
+  "name": "todo-fs-app",
+  "version": "1.0.0",
+  "description": "This is a fullstack todo app with login and jwt auth. It is based on MERN stack.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix todo-be-app && npm install --prefix todo-fe-app && npm run build --prefix todo-fe-app",
+    "start": "npm run start --prefix todo-be-app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sneeraj-by/mern-todo-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sneeraj-by/mern-todo-app/issues"
+  },
+  "homepage": "https://github.com/sneeraj-by/mern-todo-app#readme"
+}
